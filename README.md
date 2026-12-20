@@ -17,7 +17,7 @@ Zero runtime dependencies · Pure Python 3.11+ · 19 tests passing on Linux, mac
 <br />
 
 <div align="center">
-  <img src="assets/demo-terminal.svg" alt="schemac --demo terminal output" width="100%" />
+  <img src="assets/demo-terminal.png" alt="schemac --demo terminal output" width="100%" />
 </div>
 
 ## The Problem
@@ -139,7 +139,7 @@ manifest_errors = validate_manifest(model_payload, compiled.manifest_dict())
 ## Benchmarks
 
 <div align="center">
-  <img src="assets/benchmark.svg" alt="schemac microbenchmark chart" width="100%" />
+  <img src="assets/benchmark.png" alt="schemac microbenchmark chart" width="100%" />
 </div>
 
 Reproduce locally:
